@@ -1,0 +1,24 @@
+------------ Class #3: Models -------------
+Models = Data (Layer) = DB = SQL (Not in this case)
+
+In order to create a model we need to create a class inside of models.py
+Class needs to inherit from models.Model in order to work
+Each class that we create needs attributes (these ones are going to be the columns on our tables)
+Each attribute needs to belong to a data type (CharField, TextField, etc...)
+Each class can have different functions (like dunder method str)
+
+Sub-commands related to Models
+1. makemigrations - 
+2. mirgate - Help us to apply changes to the database from a migration file
+
+----- Mirgrations file -----
+A python file that contains the taskes to perform into the db 
+
+------- Others ---------
+In order to enter to the django admin site we need to create a super use
+Execute: python manage.py createsuperuser
+
+In order to display the model in the admin site we need to register the model inside of admin.py
+Add to that file: 
+1. The import of the model (from .models import Post)
+2. The command: admin.site.register(Post)

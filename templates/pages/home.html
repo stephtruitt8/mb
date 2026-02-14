@@ -8,6 +8,8 @@
 {% block css %}
     <link rel="stylesheet" href="{% static 'css/home.css' %}">
     <style>
+        
+        
         p {
             background-color: rgb(96, 180, 235);
             color: rgb(0, 0, 0);
@@ -15,10 +17,11 @@
         h1 {
             color: rgb(227, 227, 255);
         }
-        <script>
+       
+        </style>
+         <script>
             console.log("Hiya!");
         </script>
-    </style>
 {% endblock %}
 
 
@@ -36,4 +39,3 @@
     <script src="{% static 'js/home.js' %}"></script>
 {% endblock %}
 
-{% url 'about' %}
