@@ -5,14 +5,41 @@
 {% endblock %}
 
 {% block content %}
-    <h1>Posts</h1>
-    <ul>
+<div class="container py-5">
+
+    <h1 class="text-center fw-bold mb-5">Latest Posts</h1>
+
+    <div class="row g-4">
         {% for item in post %}
-        <li>
-            <h1>Title: {{ item.title }}</h1>
-            <p>Body: {{item.body|truncatechars:5 }}</p>
-            <a href="#">Continue reading....</a>
-        </li>
+        <div class="col-md-6 col-lg-4">
+
+            <div class="card h-100 shadow-sm border-0 rounded-4">
+
+                <div class="card-body d-flex flex-column">
+
+                    <h5 class="card-title fw-semibold">
+                        {{ item.title }}
+                    </h5>
+
+                    <p class="card-text text-muted">
+                        {{ item.body|truncatechars:120 }}
+                    </p>
+
+                    <div class="mt-auto">
+                        <a href="{% url 'post_detail' item.id %}" 
+                           class="btn btn-outline-primary w-100">
+                           Continue Reading →
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
         {% endfor %}
-    </ul>
+    </div>
+
+</div>
+
 {% endblock %}
